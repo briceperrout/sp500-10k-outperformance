@@ -117,3 +117,7 @@ python -m src.model_final           # modèle final d'origine, sortie console
 - **Exécution idéalisée** : pas de frais, achat au cours du jour de publication.
 - **Années dépendantes** : les sociétés d'une même année partagent le même marché. L'intervalle de
   confiance de l'écart de portefeuille est donc calculé par tirage de blocs d'années.
+
+## Licence
+
+MIT, Luca Uszynski et Brice Perrout. Voir [LICENSE](LICENSE).
